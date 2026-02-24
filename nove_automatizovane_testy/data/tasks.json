@@ -1,0 +1,35 @@
+{
+  "basicTasks": [
+    {
+      "text": "Napsat testovací scénáře",
+      "description": "Standardní task pro TASK-ADD-01"
+    },
+    {
+      "text": "Zkontrolovat dokumentaci",
+      "description": "Druhý standardní task"
+    },
+    {
+      "text": "Provést code review",
+      "description": "Třetí standardní task"
+    }
+  ],
+  "orderedTasks": [
+    { "text": "První", "order": 3 },
+    { "text": "Druhý", "order": 2 },
+    { "text": "Třetí", "order": 1 }
+  ],
+  "edgeCases": {
+    "exactly255chars": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "exactly256chars": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "xssAttempt": "<script>alert('XSS')</script>",
+    "sqlInjection": "'; DROP TABLE tasks; --",
+    "specialChars": "Úkol \"důležitý\" & naléhavý <test> 's apostrofem",
+    "onlySpaces": "   ",
+    "longName": "Toto je velmi dlouhý název úkolu který testuje limitní chování aplikace při zpracování dlouhých textových řetězců překračujících běžnou délku"
+  },
+  "userBTasks": [
+    { "text": "Úkol uživatele B - první" },
+    { "text": "Úkol uživatele B - druhý" },
+    { "text": "Úkol uživatele B - třetí" }
+  ]
+}

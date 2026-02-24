@@ -1,0 +1,576 @@
+<testsuites id="" name="" tests="48" failures="1" skipped="0" errors="0" time="50.99953299999999">
+<testsuite name="e2e/auth/login.spec.ts" timestamp="2026-02-24T18:27:44.756Z" hostname="firefox" tests="10" failures="0" skipped="0" time="22.063" errors="0">
+<testcase name="Přihlášení (login.php) › Positive scénáře › LOGIN-01: Úspěšné přihlášení přesměruje na dashboard" classname="e2e/auth/login.spec.ts" time="5.78">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-login-Přihlášení--7f808-ení-přesměruje-na-dashboard-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--7f808-ení-přesměruje-na-dashboard-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--7f808-ení-přesměruje-na-dashboard-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Přihlášení (login.php) › Negative scénáře — serverová validace › LOGIN-02: Špatné heslo zobrazí chybovou zprávu" classname="e2e/auth/login.spec.ts" time="5.734">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-login-Přihlášení--5ca70-slo-zobrazí-chybovou-zprávu-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--5ca70-slo-zobrazí-chybovou-zprávu-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--5ca70-slo-zobrazí-chybovou-zprávu-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Přihlášení (login.php) › Negative scénáře — serverová validace › LOGIN-03: Neregistrovaný email zobrazí stejnou chybovou zprávu (user enumeration protection)" classname="e2e/auth/login.spec.ts" time="1.618">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-login-Přihlášení--4f1c9-ser-enumeration-protection--firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--4f1c9-ser-enumeration-protection--firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--4f1c9-ser-enumeration-protection--firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Přihlášení (login.php) › HTML5 validace — client-side › LOGIN-04: Prázdný email — HTML5 validace zabrání odeslání" classname="e2e/auth/login.spec.ts" time="1.348">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-login-Přihlášení--e7ee9-5-validace-zabrání-odeslání-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--e7ee9-5-validace-zabrání-odeslání-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--e7ee9-5-validace-zabrání-odeslání-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Přihlášení (login.php) › HTML5 validace — client-side › LOGIN-05: Prázdné heslo — HTML5 validace zabrání odeslání" classname="e2e/auth/login.spec.ts" time="1.53">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-login-Přihlášení--5fe36-5-validace-zabrání-odeslání-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--5fe36-5-validace-zabrání-odeslání-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--5fe36-5-validace-zabrání-odeslání-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Přihlášení (login.php) › HTML5 validace — client-side › LOGIN-06: Obě pole prázdná — HTML5 validace prvního pole" classname="e2e/auth/login.spec.ts" time="1.295">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-login-Přihlášení--46b9e-HTML5-validace-prvního-pole-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--46b9e-HTML5-validace-prvního-pole-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--46b9e-HTML5-validace-prvního-pole-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Přihlášení (login.php) › Data-driven: Špatné přihlašovací údaje › Nevalidní přihlášení: Správný email, špatné heslo" classname="e2e/auth/login.spec.ts" time="1.473">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-login-Přihlášení--6c156--Správný-email-špatné-heslo-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--6c156--Správný-email-špatné-heslo-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--6c156--Správný-email-špatné-heslo-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Přihlášení (login.php) › Data-driven: Špatné přihlašovací údaje › Nevalidní přihlášení: Neregistrovaný email" classname="e2e/auth/login.spec.ts" time="1.445">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-login-Přihlášení--6045d-lášení-Neregistrovaný-email-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--6045d-lášení-Neregistrovaný-email-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--6045d-lášení-Neregistrovaný-email-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Přihlášení (login.php) › Bezpečnostní testy › SEC-AUTH-01: Přímý přístup na system.php bez session přesměruje na login.php" classname="e2e/auth/login.spec.ts" time="0.842">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-login-Přihlášení--f210e-ion-přesměruje-na-login-php-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--f210e-ion-přesměruje-na-login-php-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--f210e-ion-přesměruje-na-login-php-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Přihlášení (login.php) › Bezpečnostní testy › SEC-AUTH-02: Podvržené PHPSESSID cookie neposkytne přístup na dashboard" classname="e2e/auth/login.spec.ts" time="0.998">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-login-Přihlášení--e9f7a-skytne-přístup-na-dashboard-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--e9f7a-skytne-přístup-na-dashboard-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-login-Přihlášení--e9f7a-skytne-přístup-na-dashboard-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="e2e/auth/logout.spec.ts" timestamp="2026-02-24T18:27:44.756Z" hostname="firefox" tests="4" failures="0" skipped="0" time="8.289" errors="0">
+<testcase name="Odhlášení (logout.php) › LOGOUT-01: Odhlášení přihlášeného uživatele přesměruje na login.php" classname="e2e/auth/logout.spec.ts" time="2.791">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-logout-Odhlášení--72b69-ele-přesměruje-na-login-php-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-logout-Odhlášení--72b69-ele-přesměruje-na-login-php-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-logout-Odhlášení--72b69-ele-přesměruje-na-login-php-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Odhlášení (logout.php) › LOGOUT-01 (post-logout): Po odhlášení je system.php nedostupný bez přihlášení" classname="e2e/auth/logout.spec.ts" time="2.53">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-logout-Odhlášení--9ff38-p-nedostupný-bez-přihlášení-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-logout-Odhlášení--9ff38-p-nedostupný-bez-přihlášení-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-logout-Odhlášení--9ff38-p-nedostupný-bez-přihlášení-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Odhlášení (logout.php) › LOGOUT-02: Přímý přístup na logout.php bez session přesměruje na login.php bez chyby" classname="e2e/auth/logout.spec.ts" time="0.683">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-logout-Odhlášení--3f58f-ruje-na-login-php-bez-chyby-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-logout-Odhlášení--3f58f-ruje-na-login-php-bez-chyby-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-logout-Odhlášení--3f58f-ruje-na-login-php-bez-chyby-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Odhlášení (logout.php) › Session je správně obnovena po opětovném přihlášení" classname="e2e/auth/logout.spec.ts" time="2.285">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-logout-Odhlášení--fc4ce-ena-po-opětovném-přihlášení-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-logout-Odhlášení--fc4ce-ena-po-opětovném-přihlášení-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-logout-Odhlášení--fc4ce-ena-po-opětovném-přihlášení-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="e2e/auth/register.spec.ts" timestamp="2026-02-24T18:27:44.756Z" hostname="firefox" tests="7" failures="0" skipped="0" time="9.212" errors="0">
+<testcase name="Registrace (register.php) › Positive scénáře › REG-01: Úspěšná registrace zobrazí zprávu o úspěchu a prázdný formulář" classname="e2e/auth/register.spec.ts" time="1.624">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-register-Registra-74deb--úspěchu-a-prázdný-formulář-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-74deb--úspěchu-a-prázdný-formulář-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-74deb--úspěchu-a-prázdný-formulář-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Registrace (register.php) › Negative scénáře — serverová validace › REG-02: Duplicitní email zobrazí chybovou zprávu" classname="e2e/auth/register.spec.ts" time="1.61">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-register-Registra-ecca6-ail-zobrazí-chybovou-zprávu-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-ecca6-ail-zobrazí-chybovou-zprávu-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-ecca6-ail-zobrazí-chybovou-zprávu-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Registrace (register.php) › Negative scénáře — serverová validace › REG-07: Velmi dlouhé jméno (300 znaků) nezpůsobí PHP fatal error" classname="e2e/auth/register.spec.ts" time="1.388">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-register-Registra-1764e-ů-nezpůsobí-PHP-fatal-error-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-1764e-ů-nezpůsobí-PHP-fatal-error-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-1764e-ů-nezpůsobí-PHP-fatal-error-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Registrace (register.php) › HTML5 validace — client-side › REG-03: Prázdné pole Jméno — HTML5 validace zabrání odeslání" classname="e2e/auth/register.spec.ts" time="0.927">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-register-Registra-0a8da-5-validace-zabrání-odeslání-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-0a8da-5-validace-zabrání-odeslání-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-0a8da-5-validace-zabrání-odeslání-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Registrace (register.php) › HTML5 validace — client-side › REG-04: Prázdné pole Email — HTML5 validace zabrání odeslání" classname="e2e/auth/register.spec.ts" time="0.952">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-register-Registra-51c2a-5-validace-zabrání-odeslání-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-51c2a-5-validace-zabrání-odeslání-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-51c2a-5-validace-zabrání-odeslání-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Registrace (register.php) › HTML5 validace — client-side › REG-05: Neplatný formát emailu — HTML5 validace zabrání odeslání" classname="e2e/auth/register.spec.ts" time="1.279">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-register-Registra-9e659-5-validace-zabrání-odeslání-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-9e659-5-validace-zabrání-odeslání-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-9e659-5-validace-zabrání-odeslání-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Registrace (register.php) › HTML5 validace — client-side › REG-06: Prázdné pole Heslo — HTML5 validace zabrání odeslání" classname="e2e/auth/register.spec.ts" time="1.432">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-auth-register-Registra-18872-5-validace-zabrání-odeslání-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-18872-5-validace-zabrání-odeslání-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-auth-register-Registra-18872-5-validace-zabrání-odeslání-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="e2e/navigation/navigation.spec.ts" timestamp="2026-02-24T18:27:44.756Z" hostname="firefox" tests="11" failures="0" skipped="0" time="12.175" errors="0">
+<testcase name="Navigace a přesměrování › Navigace mezi stránkami › NAV-01: Odkaz &quot;Registrace&quot; na login.php naviguje na register.php" classname="e2e/navigation/navigation.spec.ts" time="1.005">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-navigation-navigation--6fd64-hp-naviguje-na-register-php-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-navigation-navigation--6fd64-hp-naviguje-na-register-php-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-navigation-navigation--6fd64-hp-naviguje-na-register-php-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigace a přesměrování › Navigace mezi stránkami › NAV-02: Odkaz &quot;Přihlaste se&quot; na register.php naviguje na login.php" classname="e2e/navigation/navigation.spec.ts" time="0.945">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-navigation-navigation--a7573-r-php-naviguje-na-login-php-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-navigation-navigation--a7573-r-php-naviguje-na-login-php-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-navigation-navigation--a7573-r-php-naviguje-na-login-php-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigace a přesměrování › Přesměrování po autentizaci › NAV-03: Úspěšné přihlášení přesměruje na system.php" classname="e2e/navigation/navigation.spec.ts" time="1.253">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-navigation-navigation--45fc6-ní-přesměruje-na-system-php-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-navigation-navigation--45fc6-ní-přesměruje-na-system-php-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-navigation-navigation--45fc6-ní-přesměruje-na-system-php-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigace a přesměrování › Přesměrování po autentizaci › NAV-04: Odhlášení přesměruje na login.php" classname="e2e/navigation/navigation.spec.ts" time="1.634">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-navigation-navigation--7aa92-ení-přesměruje-na-login-php-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-navigation-navigation--7aa92-ení-přesměruje-na-login-php-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-navigation-navigation--7aa92-ení-přesměruje-na-login-php-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigace a přesměrování › Přesměrování po autentizaci › NAV-05: Přímý přístup na system.php bez session přesměruje na login.php" classname="e2e/navigation/navigation.spec.ts" time="0.669">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-navigation-navigation--8a3bd-ion-přesměruje-na-login-php-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-navigation-navigation--8a3bd-ion-přesměruje-na-login-php-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-navigation-navigation--8a3bd-ion-přesměruje-na-login-php-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigace a přesměrování › Přesměrování po autentizaci › NAV-08: Přímý přístup na logout.php bez session přesměruje na login.php bez chyby" classname="e2e/navigation/navigation.spec.ts" time="0.599">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-navigation-navigation--26fee-ruje-na-login-php-bez-chyby-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-navigation-navigation--26fee-ruje-na-login-php-bez-chyby-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-navigation-navigation--26fee-ruje-na-login-php-bez-chyby-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigace a přesměrování › Přesměrování po autentizaci › NAV-09: Po odhlášení je system.php nedostupný (session zničena)" classname="e2e/navigation/navigation.spec.ts" time="1.551">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-navigation-navigation--a3829-nedostupný-session-zničena--firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-navigation-navigation--a3829-nedostupný-session-zničena--firefox/video.webm]]
+
+[[ATTACHMENT|e2e-navigation-navigation--a3829-nedostupný-session-zničena--firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigace a přesměrování › Chování s aktivní session › NAV-06: Login.php s aktivní session zobrazí formulář (bez redirect)" classname="e2e/navigation/navigation.spec.ts" time="1.365">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-navigation-navigation--ce5b6-razí-formulář-bez-redirect--firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-navigation-navigation--ce5b6-razí-formulář-bez-redirect--firefox/video.webm]]
+
+[[ATTACHMENT|e2e-navigation-navigation--ce5b6-razí-formulář-bez-redirect--firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigace a přesměrování › Chování s aktivní session › NAV-07: Register.php s aktivní session zobrazí formulář (bez redirect)" classname="e2e/navigation/navigation.spec.ts" time="1.143">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-navigation-navigation--570da-razí-formulář-bez-redirect--firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-navigation-navigation--570da-razí-formulář-bez-redirect--firefox/video.webm]]
+
+[[ATTACHMENT|e2e-navigation-navigation--570da-razí-formulář-bez-redirect--firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigace a přesměrování › Přítomnost navigačních elementů › NAV-10: Odkaz &quot;Odhlásit se&quot; je přítomen pouze na system.php" classname="e2e/navigation/navigation.spec.ts" time="1.347">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-navigation-navigation--5ff71-řítomen-pouze-na-system-php-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-navigation-navigation--5ff71-řítomen-pouze-na-system-php-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-navigation-navigation--5ff71-řítomen-pouze-na-system-php-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Navigace a přesměrování › Přítomnost navigačních elementů › NAV-11: Přímý přístup na db.php neodhalí DB credentials" classname="e2e/navigation/navigation.spec.ts" time="0.664">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-navigation-navigation--be24c-php-neodhalí-DB-credentials-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-navigation-navigation--be24c-php-neodhalí-DB-credentials-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-navigation-navigation--be24c-php-neodhalí-DB-credentials-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="e2e/tasks/task-management.spec.ts" timestamp="2026-02-24T18:27:44.756Z" hostname="firefox" tests="16" failures="1" skipped="0" time="33.466" errors="0">
+<testcase name="Správa úkolů (system.php) › Přidání úkolu › TASK-ADD-01: Úspěšné přidání tasku zobrazí task v seznamu" classname="e2e/tasks/task-management.spec.ts" time="1.436">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--7507e-asku-zobrazí-task-v-seznamu-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--7507e-asku-zobrazí-task-v-seznamu-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--7507e-asku-zobrazí-task-v-seznamu-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Přidání úkolu › TASK-ADD-02: Prázdný task text — HTML5 validace zabrání odeslání" classname="e2e/tasks/task-management.spec.ts" time="1.501">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--b2f2b-5-validace-zabrání-odeslání-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--b2f2b-5-validace-zabrání-odeslání-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--b2f2b-5-validace-zabrání-odeslání-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Přidání úkolu › TASK-ADD-03: Task s pouze mezerami je odmítnut serverovou validací" classname="e2e/tasks/task-management.spec.ts" time="1.543">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--bdc2b-dmítnut-serverovou-validací-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--bdc2b-dmítnut-serverovou-validací-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--bdc2b-dmítnut-serverovou-validací-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Přidání úkolu › TASK-ADD-04: Task o přesně 255 znacích je úspěšně přidán" classname="e2e/tasks/task-management.spec.ts" time="1.469">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--d7783-5-znacích-je-úspěšně-přidán-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--d7783-5-znacích-je-úspěšně-přidán-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--d7783-5-znacích-je-úspěšně-přidán-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Přidání úkolu › TASK-ADD-05: Task o 256 znacích nezpůsobí PHP fatal error" classname="e2e/tasks/task-management.spec.ts" time="1.773">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--82abe-h-nezpůsobí-PHP-fatal-error-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--82abe-h-nezpůsobí-PHP-fatal-error-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--82abe-h-nezpůsobí-PHP-fatal-error-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Přidání úkolu › TASK-ADD-06: XSS pokus je escapován a script se nespustí" classname="e2e/tasks/task-management.spec.ts" time="1.946">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--3c0b8-apován-a-script-se-nespustí-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--3c0b8-apován-a-script-se-nespustí-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--3c0b8-apován-a-script-se-nespustí-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Přidání úkolu › TASK-ADD-07: SQL injection je uložen jako literál, tabulka tasks existuje" classname="e2e/tasks/task-management.spec.ts" time="1.922">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--d53e3-erál-tabulka-tasks-existuje-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--d53e3-erál-tabulka-tasks-existuje-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--d53e3-erál-tabulka-tasks-existuje-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Přidání úkolu › TASK-ADD-08: Speciální znaky a diakritika jsou správně uloženy a zobrazeny" classname="e2e/tasks/task-management.spec.ts" time="1.726">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--64e91-správně-uloženy-a-zobrazeny-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--64e91-správně-uloženy-a-zobrazeny-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--64e91-správně-uloženy-a-zobrazeny-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Smazání úkolu › TASK-DEL-01: Úspěšné smazání tasku po potvrzení dialogu" classname="e2e/tasks/task-management.spec.ts" time="2.161">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--595b1--tasku-po-potvrzení-dialogu-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--595b1--tasku-po-potvrzení-dialogu-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--595b1--tasku-po-potvrzení-dialogu-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Smazání úkolu › TASK-DEL-02: Zrušení smazání — task zůstane v seznamu po odmítnutí dialogu" classname="e2e/tasks/task-management.spec.ts" time="2.134">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--b6060-eznamu-po-odmítnutí-dialogu-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--b6060-eznamu-po-odmítnutí-dialogu-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--b6060-eznamu-po-odmítnutí-dialogu-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Smazání úkolu › TASK-DEL-03: IDOR — User A nemůže smazat tasky User B" classname="e2e/tasks/task-management.spec.ts" time="2.966">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--2806c--nemůže-smazat-tasky-User-B-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--2806c--nemůže-smazat-tasky-User-B-firefox/test-finished-2.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--2806c--nemůže-smazat-tasky-User-B-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Smazání úkolu › TASK-DEL-04: Pokus o smazání neexistujícího ID nepůsobí chybu" classname="e2e/tasks/task-management.spec.ts" time="1.437">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--53ae0-stujícího-ID-nepůsobí-chybu-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--53ae0-stujícího-ID-nepůsobí-chybu-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--53ae0-stujícího-ID-nepůsobí-chybu-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Smazání úkolu › TASK-DEL-05: SQL injection přes GET delete parametr nezpůsobí chybu" classname="e2e/tasks/task-management.spec.ts" time="1.749">
+<failure message="task-management.spec.ts:272:9 TASK-DEL-05: SQL injection přes GET delete parametr nezpůsobí chybu" type="FAILURE">
+<![CDATA[  [firefox] › e2e/tasks/task-management.spec.ts:272:9 › Správa úkolů (system.php) › Smazání úkolu › TASK-DEL-05: SQL injection přes GET delete parametr nezpůsobí chybu 
+
+    Error: page.goto: NS_ERROR_NET_ERROR_RESPONSE
+    Call log:
+      - navigating to "http://localhost/test/system.php?delete=1%2BOR%2B1%3D1", waiting until "load"
+
+
+      285 |       // PHP pak redirectuje header("Location: system.php") — Playwright toto sleduje
+      286 |       // page.goto() s default waitUntil: 'load' — sleduje i PHP redirecty (302)
+    > 287 |       await loggedInPage.goto('http://localhost/test/system.php?delete=1%2BOR%2B1%3D1');
+          |                          ^
+      288 |
+      289 |       // Po PHP redirect (header Location: system.php) jsme na system.php bez query stringu
+      290 |       // Playwright waitUntil:'load' (default) počká na finální stránku po všech redirectech
+        at /var/www/html/test/nove_automatizovane_testy/tests/e2e/tasks/task-management.spec.ts:287:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/e2e-tasks-task-management--c02f1-te-parametr-nezpůsobí-chybu-firefox/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/e2e-tasks-task-management--c02f1-te-parametr-nezpůsobí-chybu-firefox/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/e2e-tasks-task-management--c02f1-te-parametr-nezpůsobí-chybu-firefox/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/e2e-tasks-task-management--c02f1-te-parametr-nezpůsobí-chybu-firefox/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/e2e-tasks-task-management--c02f1-te-parametr-nezpůsobí-chybu-firefox/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--c02f1-te-parametr-nezpůsobí-chybu-firefox/test-failed-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--c02f1-te-parametr-nezpůsobí-chybu-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--c02f1-te-parametr-nezpůsobí-chybu-firefox/error-context.md]]
+
+[[ATTACHMENT|e2e-tasks-task-management--c02f1-te-parametr-nezpůsobí-chybu-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Zobrazení úkolů › TASK-DISP-01: Nový uživatel bez tasků vidí zprávu o prázdném stavu" classname="e2e/tasks/task-management.spec.ts" time="1.313">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--9553d-idí-zprávu-o-prázdném-stavu-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--9553d-idí-zprávu-o-prázdném-stavu-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Zobrazení úkolů › TASK-DISP-02: Uživatel vidí pouze své vlastní tasky" classname="e2e/tasks/task-management.spec.ts" time="3.236">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--6ee6a-idí-pouze-své-vlastní-tasky-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--6ee6a-idí-pouze-své-vlastní-tasky-firefox/test-finished-2.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--6ee6a-idí-pouze-své-vlastní-tasky-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Správa úkolů (system.php) › Zobrazení úkolů › TASK-DISP-03: Tasky jsou zobrazeny v pořadí nejnovější první" classname="e2e/tasks/task-management.spec.ts" time="5.154">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-tasks-task-management--9887e-y-v-pořadí-nejnovější-první-firefox/test-finished-1.png]]
+
+[[ATTACHMENT|e2e-tasks-task-management--9887e-y-v-pořadí-nejnovější-první-firefox/video.webm]]
+
+[[ATTACHMENT|e2e-tasks-task-management--9887e-y-v-pořadí-nejnovější-první-firefox/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

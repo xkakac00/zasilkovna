@@ -1,0 +1,44 @@
+{
+  "validUser": {
+    "email": "platny@example.com",
+    "password": "SpravneHeslo1",
+    "firstName": "Platný",
+    "lastName": "Uživatel"
+  },
+  "duplicateUser": {
+    "email": "duplikat@example.com",
+    "password": "JineHeslo456",
+    "firstName": "Pavel",
+    "lastName": "Testovací"
+  },
+  "newUser": {
+    "email": "test.novak@example.com",
+    "password": "HesloTest123",
+    "firstName": "Jan",
+    "lastName": "Novák"
+  },
+  "redirectTestUser": {
+    "email": "redirect.test@example.com",
+    "password": "Heslo123",
+    "firstName": "Redirect",
+    "lastName": "Test"
+  },
+  "userB": {
+    "email": "user.b@example.com",
+    "password": "HesloUserB1",
+    "firstName": "User",
+    "lastName": "Beta"
+  },
+  "invalidCredentials": [
+    {
+      "email": "platny@example.com",
+      "password": "SpatneHeslo999",
+      "description": "Správný email, špatné heslo"
+    },
+    {
+      "email": "neexistuje@example.com",
+      "password": "JakekoliHeslo1",
+      "description": "Neregistrovaný email"
+    }
+  ]
+}

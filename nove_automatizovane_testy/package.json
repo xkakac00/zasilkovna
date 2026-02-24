@@ -1,0 +1,24 @@
+{
+  "name": "nove-automatizovane-testy",
+  "version": "1.0.0",
+  "description": "Playwright automatizační framework pro PHP task manager aplikaci",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:auth": "playwright test tests/e2e/auth/",
+    "test:tasks": "playwright test tests/e2e/tasks/",
+    "test:nav": "playwright test tests/e2e/navigation/",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "mysql2": "^3.9.0",
+    "bcryptjs": "^2.4.3",
+    "@types/bcryptjs": "^2.4.6"
+  }
+}
